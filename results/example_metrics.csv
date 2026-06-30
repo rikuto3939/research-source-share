@@ -1,0 +1,2 @@
+model,series,steps,rmse,nrmse
+ChESN,lorenz,5,0.000153472,0.000143210
